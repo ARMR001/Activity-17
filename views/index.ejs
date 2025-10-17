@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Feedback Form</title>
+  </head>
+  <body>
+    <h1>Feedback Form</h1>
+
+    <form action="/result" method="POST">
+      <label>Your Name (optional):</label><br />
+      <input type="text" name="name" /><br /><br />
+
+      <label>Course Title:</label><br />
+      <select name="course">
+        <option value="PHP Track">PHP Track</option>
+        <option value="JS Track">JS Track</option>
+        <option value="Python Track">Python Track</option></select
+      ><br /><br />
+
+      <label>Given Score (1-10):</label><br />
+      <select name="score">
+        <% for(let i=1; i<=10; i++) { %>
+        <option value="<%= i %>"><%= i %></option>
+        <% } %></select
+      ><br /><br />
+
+      <label>Reason:</label><br />
+      <textarea name="reason" rows="4" cols="40"></textarea><br /><br />
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
